@@ -1,7 +1,8 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import React from 'react'
+// import { NavLink } from 'react-router-dom'
 import './App.css'
+import Auth from './pages/auth'
+import Login from './pages/login'
 
 function App() {
   return (
@@ -9,6 +10,8 @@ function App() {
     <div>
       <h1>lets start new project
       </h1>
+      <Auth />
+      <Login />
     </div>
     </>
   )
