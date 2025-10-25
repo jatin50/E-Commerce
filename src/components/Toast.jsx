@@ -41,7 +41,7 @@ export const Toaster = () => {
   };
 
   return (
-    <div className="fixed top-4 right-4 z-[100] flex flex-col gap-2">
+    <div className="fixed top-4 right-4 scale-z-100 flex flex-col gap-2">
       {toasts.map(({ id, message, type }) => (
         <div
           key={id}
